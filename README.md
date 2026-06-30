@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Soumya Kushwaha 👋
+**AI Engineer | BS Data Science @ IIT Madras**
 
-<!--
-**SK011-master/SK011-master** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I bridge the gap between deep learning research and production-grade scalable systems. 
 
-Here are some ideas to get you started:
+### 🚀 What I'm Currently Working On
+- Architecting enterprise-grade **Multi-Agent LLM Systems** & **RAG Pipelines**.
+- Creating my own custom **AI Assistant**.
+- Exploring the latest advancements in Generative AI and machine learning architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+- **Core AI:** ML, DL (PyTorch), Large Language Models (LLMs), RAG, MLflow
+- **Engineering & Cloud:** Python, FastAPI, GCP, Azure, Docker, Kubernetes
+- **AI Interfaces:** React, Tailwind CSS
+
+### 📫 How to Reach Me
+- **LinkedIn:** [linkedin.com/in/soumyakushwaha12](https://linkedin.com/in/soumyakushwaha12)
+- **Portfolio:** [soumya-kushwaha.dev](https://soumya-kushwaha.dev)
